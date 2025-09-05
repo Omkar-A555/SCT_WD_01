@@ -1,0 +1,66 @@
+
+body, ul {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgb(91, 200, 236);
+  padding: 10px 1px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.6s;
+  z-index: 1000;
+}
+
+.navbar.scrolled {
+  background: rgb(43, 126, 194);
+}
+
+.navbar h1 {
+  margin: 0;
+  font-size: 20px;
+  color: white;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 5px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  padding: 6px 10px;
+  transition: background 0.4s;
+}
+
+.navbar a:hover {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 5px;
+}
+
+
+section {
+  padding: 80px 20px;
+  margin-top: 50px;
+}
+
+section:nth-child(odd) {
+  background: #f4f4f4;
+}
+
+section:nth-child(even) {
+  background: #ddd;
+}
